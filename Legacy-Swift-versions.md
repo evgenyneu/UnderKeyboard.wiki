@@ -6,7 +6,7 @@ Use the following setup instructions for the previous versions of the library if
 
 #### Add source (iOS 7+)
 
-Simply add [UnderKeyboardDistrib.swift](https://github.com/marketplacer/UnderKeyboard/blob/master/4.0.2/UnderKeyboardDistrib.swift) into your project.
+Simply add [UnderKeyboardDistrib.swift](https://github.com/marketplacer/UnderKeyboard/blob/4.0.2/Distrib/UnderKeyboardDistrib.swift) into your project.
 
 #### Setup with Carthage (iOS 8+)
 
