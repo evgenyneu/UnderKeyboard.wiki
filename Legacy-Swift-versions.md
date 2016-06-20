@@ -1,0 +1,22 @@
+Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
+
+## Swift 2.2
+
+*Library version / git tag:* 4.0.2
+
+#### Add source (iOS 7+)
+
+Simply add [UnderKeyboardDistrib.swift](https://github.com/marketplacer/UnderKeyboard/blob/master/4.0.2/UnderKeyboardDistrib.swift) into your project.
+
+#### Setup with Carthage (iOS 8+)
+
+Alternatively, add `github "marketplacer/UnderKeyboard" ~> 4.0` to your Cartfile and run `carthage update`.
+
+#### Setup with CocoaPods (iOS 8+)
+
+If you are using CocoaPods add this text to your Podfile and run `pod install`.
+
+    use_frameworks!
+    target 'Your target name'
+    pod 'UnderKeyboard', '~> 4.0'
+
