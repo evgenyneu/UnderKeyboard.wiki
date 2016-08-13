@@ -2,6 +2,14 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 3.0 Xcode 8 beta
 
+#### Xcode 8 beta 2
+
+*Library version / git tag:* 6.0.0
+
+* *File:* [UnderKeyboardDistrib.swift](https://github.com/marketplacer/UnderKeyboard/blob/6.0.0/Distrib/UnderKeyboardDistrib.swift)
+* *Carthage:* `github "marketplacer/UnderKeyboard" ~> 6.0`
+* *CocoaPods:* `pod 'UnderKeyboard', '~> 6.0'`
+
 #### Xcode 8 beta 1
 
 *Library version / git tag:* 5.0.1
