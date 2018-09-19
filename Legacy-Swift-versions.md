@@ -1,5 +1,14 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 4 Xcode 9
+
+*Library version / git tag:* 11.0.0
+
+* *File:* [UnderKeyboardDistrib.swift](https://github.com/evgenyneu/UnderKeyboard/blob/11.0.0/Distrib/UnderKeyboardDistrib.swift)
+* *Carthage:* `github "evgenyneu/UnderKeyboard" ~> 11.0`
+* *CocoaPods:* `pod 'UnderKeyboard', '~> 11.0'`
+
+
 ## Swift 4 Xcode 9 with layout guides
 
 *Library version / git tag:* 10.0.0
